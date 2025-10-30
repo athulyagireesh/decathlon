@@ -1,0 +1,1026 @@
+ *{
+    margin:0;
+    padding:0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  height: 70px;
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  text-align: center;
+}
+
+.logo {
+  height: 30px;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.search-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.search-section input {
+  width: 60%;
+  height: 35px;
+  border: none;
+  border-radius: 20px;
+  background-color: #f2f1f1;
+  padding-left: 30px;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 13px;
+}
+
+.location p {
+  line-height: 16px;
+}
+
+.icons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+}
+
+
+
+.second {
+  width:100%;
+  height: 30vh;
+  background-color: white;
+}
+
+
+.sports-container-second {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.sport-item-second {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sport-item-second img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.sport-item-second p {
+  font-size: 16px;
+  font-weight: 500;
+  padding-top: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.three{
+  width:100%;
+  height: 60vh;
+  background-color: white;
+}
+
+
+
+
+
+
+
+.four{
+  width:100%;
+  height:30vh;
+  background-color: white;
+}
+
+.sports-container-three {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.sport-item-three {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sport-item-three img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.sport-item-three p {
+  font-size: 16px;
+  font-weight: 500;
+  padding-top: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.five{
+  width:100%;
+}
+
+
+.pro-main-cards{
+    display: flex;
+    justify-content:start;
+    gap: 40px;
+    padding-left: 22px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.pro-cards{
+    border: 2px solid rgb(240, 240, 240);
+    width: 260px;
+    height: 450px;
+}
+
+.pro-img{
+    display: inline-block;
+    position: absolute;
+}
+
+.great{
+   position: relative; 
+}
+
+.great button{
+    border-radius: 0px;
+    background-color: rgb(234, 233, 255);
+    border: none;
+    font-size: x-small;
+    font-weight: 550;
+    color: rgb(58, 58, 58);
+    width: 60px;
+    height: 25px;
+}
+
+.new-arrival{
+   position: relative; 
+}
+
+.new-arrival button{
+    border-radius: 0px;
+    background-color: rgb(234, 233, 255);
+    border: none;
+    font-size: xx-small;
+    font-weight: 550;
+    color: rgb(58, 58, 58);
+    width: 80px;
+    height: 25px;
+}
+
+.price-drop{
+   position: relative; 
+}
+
+.price-drop button{
+    border-radius: 0px;
+    background-color:rgb(255, 203, 105);
+    border: none;
+    font-size: x-small;
+    font-weight: 550;
+    color: rgb(58, 58, 58);
+    width: 60px;
+    height: 25px;
+}
+
+.rate-wish{
+    display:flex;
+    gap: 115px;
+    position: relative;
+    padding-top: 220px;
+    padding-bottom: 30px;
+}
+
+.rate-wish-extra{
+    display:flex;
+    gap: 115px;
+    position: relative;
+    padding-top: 195px;
+    padding-bottom: 30px;
+}
+
+.rate{
+    padding-left: 10px;
+}
+
+.rate button{
+    display: flex;
+    padding-left: 6px;
+    gap: 10px;
+    width: 100px;
+    height: 28px;
+    align-items: center;
+    border: 1px solid rgb(202, 201, 201);
+    background-color: white;
+}
+
+.rate button p{
+    color:rgb(0, 61, 165) ;
+    font-size: small;
+    font-weight: 400;
+    font-family:"Oswald", sans-serif;
+}
+
+.pro-head{
+    font-family:"Oswald", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    padding-left: 10px;
+}
+
+.pro-para{
+    font-family:"Oswald", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    padding-top: 9px;
+    padding-left: 10px;
+}
+
+.pro-rate-off{
+    display: flex;
+    gap: 12px;
+    padding-left: 10px;
+    padding-top: 7px;
+    font-size: 11px;
+    font-family:"Oswald", sans-serif;
+}
+
+.pro-rate{
+    font-weight: 500;
+}
+
+.pro-origin-rate{
+    text-decoration: line-through;
+}
+
+.pro-offer button{
+    border: none;
+    background-color: rgb(255, 203, 105);
+    font-size: 11px;
+    font-family:"Oswald", sans-serif;
+    width: 45px;
+    height: 20px;
+}
+
+.cart-button {
+    padding-top: 39px;
+    text-align: center;
+}
+
+.cart-button button{
+    width: 245px;
+    height: 40px;
+    font-family:"Oswald", sans-serif;
+    border-radius: 0px;
+    border: 1px solid rgb(153, 152, 152);
+    background: none;
+}
+
+
+
+.six{
+  width:100%;
+  height:25vh;
+  background-color: white;
+}
+
+
+.sports-container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.sport-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sport-item img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.sport-item p {
+  font-size: 16px;
+  font-weight: 500;
+  padding-top: 8px;
+}
+
+
+
+
+.seven{
+  width:100%;
+}
+
+
+
+.pro-main-cards-seven{
+    display: flex;
+    justify-content:start;
+    gap: 40px;
+    padding-left: 22px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.pro-cards-seven{
+    border: 2px solid rgb(240, 240, 240);
+    width: 260px;
+    height: 450px;
+}
+
+.pro-img-seven{
+    display: inline-block;
+    position: absolute;
+}
+
+.great{
+   position: relative; 
+}
+
+.great button{
+    border-radius: 0px;
+    background-color: rgb(234, 233, 255);
+    border: none;
+    font-size: x-small;
+    font-weight: 550;
+    color: rgb(58, 58, 58);
+    width: 60px;
+    height: 25px;
+}
+
+.new-arrival-seven{
+   position: relative; 
+}
+
+.new-arrival-seven button{
+    border-radius: 0px;
+    background-color: rgb(234, 233, 255);
+    border: none;
+    font-size: xx-small;
+    font-weight: 550;
+    color: rgb(58, 58, 58);
+    width: 80px;
+    height: 25px;
+}
+
+.price-drop-seven{
+   position: relative; 
+}
+
+.price-drop-seven button{
+    border-radius: 0px;
+    background-color:rgb(255, 203, 105);
+    border: none;
+    font-size: x-small;
+    font-weight: 550;
+    color: rgb(58, 58, 58);
+    width: 60px;
+    height: 25px;
+}
+
+.rate-wish-seven{
+    display:flex;
+    gap: 115px;
+    position: relative;
+    padding-top: 220px;
+    padding-bottom: 30px;
+}
+
+.rate-wish-extra-seven{
+    display:flex;
+    gap: 115px;
+    position: relative;
+    padding-top: 195px;
+    padding-bottom: 30px;
+}
+
+.rate-seven{
+    padding-left: 10px;
+}
+
+.rate-seven button{
+    display: flex;
+    padding-left: 6px;
+    gap: 10px;
+    width: 100px;
+    height: 28px;
+    align-items: center;
+    border: 1px solid rgb(202, 201, 201);
+    background-color: white;
+}
+
+.rate-seven button p{
+    color:rgb(0, 61, 165) ;
+    font-size: small;
+    font-weight: 400;
+    font-family:"Oswald", sans-serif;
+}
+
+.pro-head-seven{
+    font-family:"Oswald", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    padding-left: 10px;
+}
+
+.pro-para-seven{
+    font-family:"Oswald", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    padding-top: 9px;
+    padding-left: 10px;
+}
+
+.pro-rate-off-seven{
+    display: flex;
+    gap: 12px;
+    padding-left: 10px;
+    padding-top: 7px;
+    font-size: 11px;
+    font-family:"Oswald", sans-serif;
+}
+
+.pro-rate-seven{
+    font-weight: 500;
+}
+
+.pro-origin-rate-seven{
+    text-decoration: line-through;
+}
+
+.pro-offer-seven button-{
+    border: none;
+    background-color: rgb(255, 203, 105);
+    font-size: 11px;
+    font-family:"Oswald", sans-serif;
+    width: 45px;
+    height: 20px;
+}
+
+.cart-button-seven {
+    padding-top: 39px;
+    text-align: center;
+}
+
+.cart-button-seven button{
+    width: 245px;
+    height: 40px;
+    font-family:"Oswald", sans-serif;
+    border-radius: 0px;
+    border: 1px solid rgb(153, 152, 152);
+    background: none;
+}
+
+
+
+
+
+
+
+.eight{
+  width:100%;
+}
+
+.head-eight{
+  color:black;
+  padding-left: 40px;
+}
+
+.pro-main-cards-eight{
+    display: flex;
+    justify-content:start;
+    gap: 40px;
+    padding-left: 22px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.pro-cards-eight{
+    border: 2px solid rgb(240, 240, 240);
+    width: 260px;
+    height: 450px;
+}
+
+.pro-img-eight{
+    display: inline-block;
+    position: absolute;
+}
+
+.great{
+   position: relative; 
+}
+
+.great button{
+    border-radius: 0px;
+    background-color: rgb(234, 233, 255);
+    border: none;
+    font-size: x-small;
+    font-weight: 550;
+    color: rgb(58, 58, 58);
+    width: 60px;
+    height: 25px;
+}
+
+.new-arrival-eight{
+   position: relative; 
+}
+
+.new-arrival-eight button{
+    border-radius: 0px;
+    background-color: rgb(234, 233, 255);
+    border: none;
+    font-size: xx-small;
+    font-weight: 550;
+    color: rgb(58, 58, 58);
+    width: 80px;
+    height: 25px;
+}
+
+.price-drop-eight{
+   position: relative; 
+}
+
+.price-drop-eight button{
+    border-radius: 0px;
+    background-color:rgb(255, 203, 105);
+    border: none;
+    font-size: x-small;
+    font-weight: 550;
+    color: rgb(58, 58, 58);
+    width: 60px;
+    height: 25px;
+}
+
+.rate-wish-eight{
+    display:flex;
+    gap: 115px;
+    position: relative;
+    padding-top: 220px;
+    padding-bottom: 30px;
+}
+
+.rate-wish-extra-eight{
+    display:flex;
+    gap: 115px;
+    position: relative;
+    padding-top: 195px;
+    padding-bottom: 30px;
+}
+
+.rate-eight{
+    padding-left: 10px;
+}
+
+.rate-eight button{
+    display: flex;
+    padding-left: 6px;
+    gap: 10px;
+    width: 100px;
+    height: 28px;
+    align-items: center;
+    border: 1px solid rgb(202, 201, 201);
+    background-color: white;
+}
+
+.rate-eight button p{
+    color:rgb(0, 61, 165) ;
+    font-size: small;
+    font-weight: 400;
+    font-family:"Oswald", sans-serif;
+}
+
+.pro-head-eight{
+    font-family:"Oswald", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    padding-left: 10px;
+}
+
+.pro-para-eight{
+    font-family:"Oswald", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    padding-top: 9px;
+    padding-left: 10px;
+}
+
+.pro-rate-off-eight{
+    display: flex;
+    gap: 12px;
+    padding-left: 10px;
+    padding-top: 7px;
+    font-size: 11px;
+    font-family:"Oswald", sans-serif;
+}
+
+.pro-rate-eight{
+    font-weight: 500;
+}
+
+.pro-origin-rate-eight{
+    text-decoration: line-through;
+}
+
+.pro-offer-eight button{
+    border: none;
+    background-color: rgb(255, 203, 105);
+    font-size: 11px;
+    font-family:"Oswald", sans-serif;
+    width: 45px;
+    height: 20px;
+}
+
+.cart-button-eight {
+    padding-top: 39px;
+    text-align: center;
+}
+
+.cart-button-eight button{
+    width: 245px;
+    height: 40px;
+    font-family:"Oswald", sans-serif;
+    border-radius: 0px;
+    border: 1px solid rgb(153, 152, 152);
+    background: none;
+}
+
+
+
+.nine{
+  width:100%;
+  height:60vh;
+}
+
+
+
+.ten{
+  width:100%;
+}
+
+
+.pro-main-cards-ten{
+    display: flex;
+    justify-content:start;
+    gap: 40px;
+    padding-left: 22px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.pro-cards-ten{
+    border: 2px solid rgb(240, 240, 240);
+    width: 260px;
+    height: 450px;
+}
+
+.pro-img-ten{
+    display: inline-block;
+    position: absolute;
+}
+
+.great{
+   position: relative; 
+}
+
+.great button{
+    border-radius: 0px;
+    background-color: rgb(234, 233, 255);
+    border: none;
+    font-size: x-small;
+    font-weight: 550;
+    color: rgb(58, 58, 58);
+    width: 60px;
+    height: 25px;
+}
+
+.new-arrival-ten{
+   position: relative; 
+}
+
+.new-arrival-ten button{
+    border-radius: 0px;
+    background-color: rgb(234, 233, 255);
+    border: none;
+    font-size: xx-small;
+    font-weight: 550;
+    color: rgb(58, 58, 58);
+    width: 80px;
+    height: 25px;
+}
+
+.price-drop-ten{
+   position: relative; 
+}
+
+.price-drop-ten button{
+    border-radius: 0px;
+    background-color:rgb(255, 203, 105);
+    border: none;
+    font-size: x-small;
+    font-weight: 550;
+    color: rgb(58, 58, 58);
+    width: 60px;
+    height: 25px;
+}
+
+.rate-wish-ten{
+    display:flex;
+    gap: 115px;
+    position: relative;
+    padding-top: 220px;
+    padding-bottom: 30px;
+}
+
+.rate-wish-extra-ten{
+    display:flex;
+    gap: 115px;
+    position: relative;
+    padding-top: 195px;
+    padding-bottom: 30px;
+}
+
+.rate-ten{
+    padding-left: 10px;
+}
+
+.rate-ten button{
+    display: flex;
+    padding-left: 6px;
+    gap: 10px;
+    width: 100px;
+    height: 28px;
+    align-items: center;
+    border: 1px solid rgb(202, 201, 201);
+    background-color: white;
+}
+
+.rate-ten button p{
+    color:rgb(0, 61, 165) ;
+    font-size: small;
+    font-weight: 400;
+    font-family:"Oswald", sans-serif;
+}
+
+.pro-head-ten{
+    font-family:"Oswald", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    padding-left: 10px;
+}
+
+.pro-para-ten{
+    font-family:"Oswald", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    padding-top: 9px;
+    padding-left: 10px;
+}
+
+.pro-rate-off-ten{
+    display: flex;
+    gap: 12px;
+    padding-left: 10px;
+    padding-top: 7px;
+    font-size: 11px;
+    font-family:"Oswald", sans-serif;
+}
+
+.pro-rate-ten{
+    font-weight: 500;
+}
+
+.pro-origin-rate-ten{
+    text-decoration: line-through;
+}
+
+.pro-offer-ten button{
+    border: none;
+    background-color: rgb(255, 203, 105);
+    font-size: 11px;
+    font-family:"Oswald", sans-serif;
+    width: 45px;
+    height: 20px;
+}
+
+.cart-button-ten {
+    padding-top: 39px;
+    text-align: center;
+}
+
+.cart-button-ten button{
+    width: 245px;
+    height: 40px;
+    font-family:"Oswald", sans-serif;
+    border-radius: 0px;
+    border: 1px solid rgb(153, 152, 152);
+    background: none;
+}
+
+
+
+
+
+
+.eleven{
+  width:100%;
+  height: 60vh;
+  background-color: white;
+}
+
+
+
+
+.twelve{
+  width:100%;
+  height: 60vh;
+  background-color: white;
+}
+
+
+
+
+
+
+.thirteen{
+  width:100%;
+  height: 60vh;
+  background-color: white;
+}
+
+
+
+.fourteen{
+  width:100%;
+  height:70vh;
+}
+
+.head-budget h4{
+  color: black;
+}
+
+.bud-img img{
+  padding-left: 35px;
+  gap:30px;
+}
+
+
+
+.fifteen{
+  width:100%;
+  height:70vh;
+}
+
+.head-unite h4{
+  color:black;
+}
+
+.unite-img img{
+    padding-left: 35px;
+  gap:30px;
+}
+
+
+.sixteen{
+  width:100%;
+  height:70vh;
+}
+
+
+
+
+.seventeen{
+  width:100%;
+  height:70vh;
+}
+
+.head-upto h4{
+  color:black;
+}
+
+.upto-img img{
+    padding-left: 35px;
+  gap:30px;
+}
+
+
+
+
+.eightteen{
+  width:100%;
+  height:60vh;
+}
+
+.head-service h4{
+  color:black;
+}
+
+.service-img img{
+    padding-left: 35px;
+  gap:30px;
+}
+
+.space{
+  width:100%;
+  height:20vh;
+}
+
+.nineteen{
+  width:100%;
+  height:50vh;
+}
+
+
+.twenty{
+  width:100%;
+  height:150vh;
+  background-color: white;
+}
+
+.our h2{
+  color: black;
+  padding-left: 30px;
+}
+
+.description p{
+  color:black;
+  padding-top: 50px;
+  padding-left: 30px;
+}
